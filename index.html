@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f7f4ec" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f7f4ec'/%3E%3Crect x='1' y='1' width='30' height='30' fill='none' stroke='%23141414' stroke-width='2'/%3E%3Ccircle cx='16' cy='15' r='9' fill='%23141414'/%3E%3Ccircle cx='16' cy='15' r='6.4' fill='%23f7f4ec'/%3E%3Ccircle cx='13.4' cy='14' r='1.5' fill='%23141414'/%3E%3Ccircle cx='18.6' cy='14' r='1.5' fill='%23141414'/%3E%3Crect x='13.4' y='20' width='5.2' height='6' fill='%23e11d2e'/%3E%3C/svg%3E"
+    />
+    <meta
+      name="description"
+      content="小羊吃草 · 今日不宜上班：实习生小羊甩着回旋美工刀清工位，甩锅、画大饼，攒满发疯掀翻 KPI 大魔王。"
+    />
+    <title>小羊吃草 · 今日不宜上班</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" aria-label="小羊吃草今日不宜上班游戏画面"></canvas>
+      <div id="hud" class="hud hidden" aria-live="off">
+        <div class="hud-row">
+          <div class="hearts" id="hearts" aria-label="生命"></div>
+          <div class="pill combo hidden" id="combo">×0</div>
+          <div class="pill" id="time">0:00</div>
+          <div class="pill" id="area">0 ㎡</div>
+        </div>
+        <div class="xp">
+          <div class="xp-fill" id="xp-fill"></div>
+          <div class="xp-text" id="xp-text">Lv.1 · 0/40</div>
+        </div>
+        <div class="boss-bar hidden" id="boss-bar">
+          <div class="boss-name" id="boss-name">KPI 大魔王</div>
+          <div class="boss-track"><div class="boss-fill" id="boss-fill"></div></div>
+        </div>
+        <div class="buffs" id="buffs"></div>
+      </div>
+      <div id="build-bar" class="build-bar hidden" aria-live="off"></div>
+      <button id="awaken-btn" class="awaken hidden" type="button" aria-label="发疯">
+        <span class="awaken-inner">
+          <b id="awaken-word">发疯</b>
+          <span id="awaken-sub">0%</span>
+        </span>
+      </button>
+      <div id="toast" class="toast hidden" role="status"></div>
+      <div id="overlay" class="overlay"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

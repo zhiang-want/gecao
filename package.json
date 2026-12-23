@@ -1,0 +1,19 @@
+{
+  "name": "wuxian-gecao",
+  "private": true,
+  "version": "0.7.0",
+  "type": "module",
+  "description": "小羊吃草 · 今日不宜上班（日报头版）：实习生小羊甩回旋美工刀与两种质变、甩锅巨浪/画大饼、四个被动、发疯觉醒、甲方总监与工单、KPI 大魔王二阶段与 DDL、HUD 构筑条、报纸头版平面编辑风美术",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^2.1.9"
+  }
+}
